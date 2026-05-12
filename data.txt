@@ -1,0 +1,5 @@
+Name: Amanda
+Age: 45
+Favourite colour: blue
+Favourite season: spring
+Favourite hobby: sleep
